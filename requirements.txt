@@ -1,0 +1,8 @@
+face_recognition
+opencv-python
+ultralytics
+gtts
+easyocr
+numpy
+SpeechRecognition
+PyAudio

@@ -1,0 +1,32 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.env
+
+# Project specific
+datasets/
+my_currency_data/
+runs/
+audio_cache/
+known_faces/
+temp_dataset/
+currency_templates/
+Turkish Lira/
+web_app/
+
+# Media and Models
+*.mp3
+*.pt
+*.wav
+*.jpg
+*.png
+*.jpeg
+
+# Database and Logs
+*.db
+*.log
+
+# Temporary files
+temp_*
